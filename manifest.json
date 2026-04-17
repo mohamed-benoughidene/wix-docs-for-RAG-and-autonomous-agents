@@ -1,0 +1,2025 @@
+{
+  "source": "https://dev.wix.com/docs/llms.txt",
+  "downloaded_at_epoch": 1776457824,
+  "total_found": 336,
+  "downloaded_ok": 336,
+  "failed": 0,
+  "files": [
+    {
+      "url": "https://dev.wix.com/docs/api-reference.md",
+      "path": "wix-docs/docs/api-reference.md",
+      "status": "ok",
+      "bytes": 53392
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/account-level.md",
+      "path": "wix-docs/docs/api-reference/account-level.md",
+      "status": "ok",
+      "bytes": 13482
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/account-level/about-account-level-apis.md",
+      "path": "wix-docs/docs/api-reference/account-level/about-account-level-apis.md",
+      "status": "ok",
+      "bytes": 4067
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/account-level/b2b-site-management.md",
+      "path": "wix-docs/docs/api-reference/account-level/b2b-site-management.md",
+      "status": "ok",
+      "bytes": 1144
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/account-level/domains.md",
+      "path": "wix-docs/docs/api-reference/account-level/domains.md",
+      "status": "ok",
+      "bytes": 6319
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/account-level/resellers.md",
+      "path": "wix-docs/docs/api-reference/account-level/resellers.md",
+      "status": "ok",
+      "bytes": 2550
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/account-level/sites.md",
+      "path": "wix-docs/docs/api-reference/account-level/sites.md",
+      "status": "ok",
+      "bytes": 4175
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/account-level/user-management.md",
+      "path": "wix-docs/docs/api-reference/account-level/user-management.md",
+      "status": "ok",
+      "bytes": 5140
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/app-management.md",
+      "path": "wix-docs/docs/api-reference/app-management.md",
+      "status": "ok",
+      "bytes": 9061
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/app-management/app-billing.md",
+      "path": "wix-docs/docs/api-reference/app-management/app-billing.md",
+      "status": "ok",
+      "bytes": 3676
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/app-management/app-instance.md",
+      "path": "wix-docs/docs/api-reference/app-management/app-instance.md",
+      "status": "ok",
+      "bytes": 1692
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/app-management/app-permissions.md",
+      "path": "wix-docs/docs/api-reference/app-management/app-permissions.md",
+      "status": "ok",
+      "bytes": 1016
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/app-management/bi-event.md",
+      "path": "wix-docs/docs/api-reference/app-management/bi-event.md",
+      "status": "ok",
+      "bytes": 598
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/app-management/editor-deep-link.md",
+      "path": "wix-docs/docs/api-reference/app-management/editor-deep-link.md",
+      "status": "ok",
+      "bytes": 594
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/app-management/embedded-scripts.md",
+      "path": "wix-docs/docs/api-reference/app-management/embedded-scripts.md",
+      "status": "ok",
+      "bytes": 886
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/app-management/market-listing-v1.md",
+      "path": "wix-docs/docs/api-reference/app-management/market-listing-v1.md",
+      "status": "ok",
+      "bytes": 695
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/app-management/oauth-2.md",
+      "path": "wix-docs/docs/api-reference/app-management/oauth-2.md",
+      "status": "ok",
+      "bytes": 839
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/app-management/site-plugins.md",
+      "path": "wix-docs/docs/api-reference/app-management/site-plugins.md",
+      "status": "ok",
+      "bytes": 937
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/articles.md",
+      "path": "wix-docs/docs/api-reference/articles.md",
+      "status": "ok",
+      "bytes": 5707
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/articles/ai-tools.md",
+      "path": "wix-docs/docs/api-reference/articles/ai-tools.md",
+      "status": "ok",
+      "bytes": 1220
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/articles/authentication.md",
+      "path": "wix-docs/docs/api-reference/articles/authentication.md",
+      "status": "ok",
+      "bytes": 630
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/articles/platform-overview.md",
+      "path": "wix-docs/docs/api-reference/articles/platform-overview.md",
+      "status": "ok",
+      "bytes": 1046
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/articles/sdk-setup-and-usage.md",
+      "path": "wix-docs/docs/api-reference/articles/sdk-setup-and-usage.md",
+      "status": "ok",
+      "bytes": 911
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/articles/work-with-wix-apis.md",
+      "path": "wix-docs/docs/api-reference/articles/work-with-wix-apis.md",
+      "status": "ok",
+      "bytes": 2856
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/assets.md",
+      "path": "wix-docs/docs/api-reference/assets.md",
+      "status": "ok",
+      "bytes": 5999
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/assets/http-functions.md",
+      "path": "wix-docs/docs/api-reference/assets/http-functions.md",
+      "status": "ok",
+      "bytes": 1738
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/assets/media.md",
+      "path": "wix-docs/docs/api-reference/assets/media.md",
+      "status": "ok",
+      "bytes": 5623
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/assets/pro-gallery.md",
+      "path": "wix-docs/docs/api-reference/assets/pro-gallery.md",
+      "status": "ok",
+      "bytes": 2427
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/assets/rich-content.md",
+      "path": "wix-docs/docs/api-reference/assets/rich-content.md",
+      "status": "ok",
+      "bytes": 1427
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-management.md",
+      "path": "wix-docs/docs/api-reference/business-management.md",
+      "status": "ok",
+      "bytes": 82778
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-management/ai-site-chat.md",
+      "path": "wix-docs/docs/api-reference/business-management/ai-site-chat.md",
+      "status": "ok",
+      "bytes": 2525
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-management/analytics.md",
+      "path": "wix-docs/docs/api-reference/business-management/analytics.md",
+      "status": "ok",
+      "bytes": 1869
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-management/app-installation.md",
+      "path": "wix-docs/docs/api-reference/business-management/app-installation.md",
+      "status": "ok",
+      "bytes": 2077
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-management/async-job.md",
+      "path": "wix-docs/docs/api-reference/business-management/async-job.md",
+      "status": "ok",
+      "bytes": 865
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-management/automations.md",
+      "path": "wix-docs/docs/api-reference/business-management/automations.md",
+      "status": "ok",
+      "bytes": 12187
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-management/branches.md",
+      "path": "wix-docs/docs/api-reference/business-management/branches.md",
+      "status": "ok",
+      "bytes": 1970
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-management/calendar.md",
+      "path": "wix-docs/docs/api-reference/business-management/calendar.md",
+      "status": "ok",
+      "bytes": 8829
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-management/captcha.md",
+      "path": "wix-docs/docs/api-reference/business-management/captcha.md",
+      "status": "ok",
+      "bytes": 513
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-management/cookie-consent-policy.md",
+      "path": "wix-docs/docs/api-reference/business-management/cookie-consent-policy.md",
+      "status": "ok",
+      "bytes": 4904
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-management/custom-embeds.md",
+      "path": "wix-docs/docs/api-reference/business-management/custom-embeds.md",
+      "status": "ok",
+      "bytes": 1639
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-management/dashboard.md",
+      "path": "wix-docs/docs/api-reference/business-management/dashboard.md",
+      "status": "ok",
+      "bytes": 2284
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-management/data-extension-schema.md",
+      "path": "wix-docs/docs/api-reference/business-management/data-extension-schema.md",
+      "status": "ok",
+      "bytes": 1881
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-management/faq-app.md",
+      "path": "wix-docs/docs/api-reference/business-management/faq-app.md",
+      "status": "ok",
+      "bytes": 7050
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-management/functions.md",
+      "path": "wix-docs/docs/api-reference/business-management/functions.md",
+      "status": "ok",
+      "bytes": 10321
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-management/get-paid.md",
+      "path": "wix-docs/docs/api-reference/business-management/get-paid.md",
+      "status": "ok",
+      "bytes": 16863
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-management/headless.md",
+      "path": "wix-docs/docs/api-reference/business-management/headless.md",
+      "status": "ok",
+      "bytes": 5010
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-management/locations.md",
+      "path": "wix-docs/docs/api-reference/business-management/locations.md",
+      "status": "ok",
+      "bytes": 2131
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-management/marketing.md",
+      "path": "wix-docs/docs/api-reference/business-management/marketing.md",
+      "status": "ok",
+      "bytes": 20101
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-management/multilingual.md",
+      "path": "wix-docs/docs/api-reference/business-management/multilingual.md",
+      "status": "ok",
+      "bytes": 13614
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-management/notifications.md",
+      "path": "wix-docs/docs/api-reference/business-management/notifications.md",
+      "status": "ok",
+      "bytes": 1066
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-management/online-programs.md",
+      "path": "wix-docs/docs/api-reference/business-management/online-programs.md",
+      "status": "ok",
+      "bytes": 3671
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-management/payments.md",
+      "path": "wix-docs/docs/api-reference/business-management/payments.md",
+      "status": "ok",
+      "bytes": 16487
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-management/secrets.md",
+      "path": "wix-docs/docs/api-reference/business-management/secrets.md",
+      "status": "ok",
+      "bytes": 1203
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-management/site-properties.md",
+      "path": "wix-docs/docs/api-reference/business-management/site-properties.md",
+      "status": "ok",
+      "bytes": 1928
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-management/site-search.md",
+      "path": "wix-docs/docs/api-reference/business-management/site-search.md",
+      "status": "ok",
+      "bytes": 1042
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-management/site-urls.md",
+      "path": "wix-docs/docs/api-reference/business-management/site-urls.md",
+      "status": "ok",
+      "bytes": 1683
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-management/tags.md",
+      "path": "wix-docs/docs/api-reference/business-management/tags.md",
+      "status": "ok",
+      "bytes": 970
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-solutions.md",
+      "path": "wix-docs/docs/api-reference/business-solutions.md",
+      "status": "ok",
+      "bytes": 89195
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-solutions/benefit-programs.md",
+      "path": "wix-docs/docs/api-reference/business-solutions/benefit-programs.md",
+      "status": "ok",
+      "bytes": 11676
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-solutions/blog.md",
+      "path": "wix-docs/docs/api-reference/business-solutions/blog.md",
+      "status": "ok",
+      "bytes": 9078
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-solutions/bookings.md",
+      "path": "wix-docs/docs/api-reference/business-solutions/bookings.md",
+      "status": "ok",
+      "bytes": 51411
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-solutions/cms.md",
+      "path": "wix-docs/docs/api-reference/business-solutions/cms.md",
+      "status": "ok",
+      "bytes": 29678
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-solutions/coupons.md",
+      "path": "wix-docs/docs/api-reference/business-solutions/coupons.md",
+      "status": "ok",
+      "bytes": 2452
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-solutions/donations.md",
+      "path": "wix-docs/docs/api-reference/business-solutions/donations.md",
+      "status": "ok",
+      "bytes": 3596
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-solutions/e-commerce.md",
+      "path": "wix-docs/docs/api-reference/business-solutions/e-commerce.md",
+      "status": "ok",
+      "bytes": 32333
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-solutions/events.md",
+      "path": "wix-docs/docs/api-reference/business-solutions/events.md",
+      "status": "ok",
+      "bytes": 25891
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-solutions/forum.md",
+      "path": "wix-docs/docs/api-reference/business-solutions/forum.md",
+      "status": "ok",
+      "bytes": 3408
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-solutions/gift-cards.md",
+      "path": "wix-docs/docs/api-reference/business-solutions/gift-cards.md",
+      "status": "ok",
+      "bytes": 3260
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-solutions/portfolio.md",
+      "path": "wix-docs/docs/api-reference/business-solutions/portfolio.md",
+      "status": "ok",
+      "bytes": 6755
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-solutions/pricing-plans.md",
+      "path": "wix-docs/docs/api-reference/business-solutions/pricing-plans.md",
+      "status": "ok",
+      "bytes": 9315
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-solutions/restaurants.md",
+      "path": "wix-docs/docs/api-reference/business-solutions/restaurants.md",
+      "status": "ok",
+      "bytes": 33686
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-solutions/stores.md",
+      "path": "wix-docs/docs/api-reference/business-solutions/stores.md",
+      "status": "ok",
+      "bytes": 38231
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/business-solutions/suppliers-hub.md",
+      "path": "wix-docs/docs/api-reference/business-solutions/suppliers-hub.md",
+      "status": "ok",
+      "bytes": 5111
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/crm.md",
+      "path": "wix-docs/docs/api-reference/crm.md",
+      "status": "ok",
+      "bytes": 18121
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/crm/communication.md",
+      "path": "wix-docs/docs/api-reference/crm/communication.md",
+      "status": "ok",
+      "bytes": 4698
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/crm/community.md",
+      "path": "wix-docs/docs/api-reference/crm/community.md",
+      "status": "ok",
+      "bytes": 9945
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/crm/crm.md",
+      "path": "wix-docs/docs/api-reference/crm/crm.md",
+      "status": "ok",
+      "bytes": 6058
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/crm/forms.md",
+      "path": "wix-docs/docs/api-reference/crm/forms.md",
+      "status": "ok",
+      "bytes": 10291
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/crm/loyalty-program.md",
+      "path": "wix-docs/docs/api-reference/crm/loyalty-program.md",
+      "status": "ok",
+      "bytes": 17425
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/crm/members-contacts.md",
+      "path": "wix-docs/docs/api-reference/crm/members-contacts.md",
+      "status": "ok",
+      "bytes": 7229
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/site.md",
+      "path": "wix-docs/docs/api-reference/site.md",
+      "status": "ok",
+      "bytes": 937
+    },
+    {
+      "url": "https://dev.wix.com/docs/api-reference/site/viewer.md",
+      "path": "wix-docs/docs/api-reference/site/viewer.md",
+      "status": "ok",
+      "bytes": 1235
+    },
+    {
+      "url": "https://dev.wix.com/docs/build-apps.md",
+      "path": "wix-docs/docs/build-apps.md",
+      "status": "ok",
+      "bytes": 18736
+    },
+    {
+      "url": "https://dev.wix.com/docs/build-apps/develop-your-app.md",
+      "path": "wix-docs/docs/build-apps/develop-your-app.md",
+      "status": "ok",
+      "bytes": 16214
+    },
+    {
+      "url": "https://dev.wix.com/docs/build-apps/develop-your-app/about-developing-apps.md",
+      "path": "wix-docs/docs/build-apps/develop-your-app/about-developing-apps.md",
+      "status": "ok",
+      "bytes": 10506
+    },
+    {
+      "url": "https://dev.wix.com/docs/build-apps/develop-your-app/access.md",
+      "path": "wix-docs/docs/build-apps/develop-your-app/access.md",
+      "status": "ok",
+      "bytes": 2833
+    },
+    {
+      "url": "https://dev.wix.com/docs/build-apps/develop-your-app/api-integrations.md",
+      "path": "wix-docs/docs/build-apps/develop-your-app/api-integrations.md",
+      "status": "ok",
+      "bytes": 1338
+    },
+    {
+      "url": "https://dev.wix.com/docs/build-apps/develop-your-app/app-workspace.md",
+      "path": "wix-docs/docs/build-apps/develop-your-app/app-workspace.md",
+      "status": "ok",
+      "bytes": 1097
+    },
+    {
+      "url": "https://dev.wix.com/docs/build-apps/develop-your-app/design.md",
+      "path": "wix-docs/docs/build-apps/develop-your-app/design.md",
+      "status": "ok",
+      "bytes": 756
+    },
+    {
+      "url": "https://dev.wix.com/docs/build-apps/develop-your-app/extensions.md",
+      "path": "wix-docs/docs/build-apps/develop-your-app/extensions.md",
+      "status": "ok",
+      "bytes": 10827
+    },
+    {
+      "url": "https://dev.wix.com/docs/build-apps/develop-your-app/frameworks.md",
+      "path": "wix-docs/docs/build-apps/develop-your-app/frameworks.md",
+      "status": "ok",
+      "bytes": 19205
+    },
+    {
+      "url": "https://dev.wix.com/docs/build-apps/develop-your-app/wix-business-solutions.md",
+      "path": "wix-docs/docs/build-apps/develop-your-app/wix-business-solutions.md",
+      "status": "ok",
+      "bytes": 2905
+    },
+    {
+      "url": "https://dev.wix.com/docs/build-apps/develop-your-app/wix-mcp.md",
+      "path": "wix-docs/docs/build-apps/develop-your-app/wix-mcp.md",
+      "status": "ok",
+      "bytes": 594
+    },
+    {
+      "url": "https://dev.wix.com/docs/build-apps/get-started.md",
+      "path": "wix-docs/docs/build-apps/get-started.md",
+      "status": "ok",
+      "bytes": 6585
+    },
+    {
+      "url": "https://dev.wix.com/docs/build-apps/get-started/get-an-idea.md",
+      "path": "wix-docs/docs/build-apps/get-started/get-an-idea.md",
+      "status": "ok",
+      "bytes": 14878
+    },
+    {
+      "url": "https://dev.wix.com/docs/build-apps/get-started/overview.md",
+      "path": "wix-docs/docs/build-apps/get-started/overview.md",
+      "status": "ok",
+      "bytes": 1203
+    },
+    {
+      "url": "https://dev.wix.com/docs/build-apps/get-started/quick-start.md",
+      "path": "wix-docs/docs/build-apps/get-started/quick-start.md",
+      "status": "ok",
+      "bytes": 781
+    },
+    {
+      "url": "https://dev.wix.com/docs/build-apps/get-started/templates.md",
+      "path": "wix-docs/docs/build-apps/get-started/templates.md",
+      "status": "ok",
+      "bytes": 416
+    },
+    {
+      "url": "https://dev.wix.com/docs/build-apps/get-started/tutorials.md",
+      "path": "wix-docs/docs/build-apps/get-started/tutorials.md",
+      "status": "ok",
+      "bytes": 4840
+    },
+    {
+      "url": "https://dev.wix.com/docs/build-apps/launch-your-app.md",
+      "path": "wix-docs/docs/build-apps/launch-your-app.md",
+      "status": "ok",
+      "bytes": 9071
+    },
+    {
+      "url": "https://dev.wix.com/docs/build-apps/launch-your-app/about-launching-apps.md",
+      "path": "wix-docs/docs/build-apps/launch-your-app/about-launching-apps.md",
+      "status": "ok",
+      "bytes": 7503
+    },
+    {
+      "url": "https://dev.wix.com/docs/build-apps/launch-your-app/app-distribution.md",
+      "path": "wix-docs/docs/build-apps/launch-your-app/app-distribution.md",
+      "status": "ok",
+      "bytes": 1543
+    },
+    {
+      "url": "https://dev.wix.com/docs/build-apps/launch-your-app/app-promotion.md",
+      "path": "wix-docs/docs/build-apps/launch-your-app/app-promotion.md",
+      "status": "ok",
+      "bytes": 2283
+    },
+    {
+      "url": "https://dev.wix.com/docs/build-apps/launch-your-app/legal-and-security.md",
+      "path": "wix-docs/docs/build-apps/launch-your-app/legal-and-security.md",
+      "status": "ok",
+      "bytes": 1642
+    },
+    {
+      "url": "https://dev.wix.com/docs/build-apps/launch-your-app/localization.md",
+      "path": "wix-docs/docs/build-apps/launch-your-app/localization.md",
+      "status": "ok",
+      "bytes": 829
+    },
+    {
+      "url": "https://dev.wix.com/docs/build-apps/launch-your-app/market-listing.md",
+      "path": "wix-docs/docs/build-apps/launch-your-app/market-listing.md",
+      "status": "ok",
+      "bytes": 1135
+    },
+    {
+      "url": "https://dev.wix.com/docs/build-apps/launch-your-app/pricing-and-billing.md",
+      "path": "wix-docs/docs/build-apps/launch-your-app/pricing-and-billing.md",
+      "status": "ok",
+      "bytes": 2716
+    },
+    {
+      "url": "https://dev.wix.com/docs/build-apps/manage-your-app.md",
+      "path": "wix-docs/docs/build-apps/manage-your-app.md",
+      "status": "ok",
+      "bytes": 1910
+    },
+    {
+      "url": "https://dev.wix.com/docs/build-apps/manage-your-app/contact-us.md",
+      "path": "wix-docs/docs/build-apps/manage-your-app/contact-us.md",
+      "status": "ok",
+      "bytes": 511
+    },
+    {
+      "url": "https://dev.wix.com/docs/build-apps/manage-your-app/data-and-analytics.md",
+      "path": "wix-docs/docs/build-apps/manage-your-app/data-and-analytics.md",
+      "status": "ok",
+      "bytes": 743
+    },
+    {
+      "url": "https://dev.wix.com/docs/build-apps/manage-your-app/user-support.md",
+      "path": "wix-docs/docs/build-apps/manage-your-app/user-support.md",
+      "status": "ok",
+      "bytes": 725
+    },
+    {
+      "url": "https://dev.wix.com/docs/build-apps/manage-your-app/versioning.md",
+      "path": "wix-docs/docs/build-apps/manage-your-app/versioning.md",
+      "status": "ok",
+      "bytes": 691
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites-sdk.md",
+      "path": "wix-docs/docs/develop-websites-sdk.md",
+      "status": "ok",
+      "bytes": 13236
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites-sdk/code-your-site.md",
+      "path": "wix-docs/docs/develop-websites-sdk/code-your-site.md",
+      "status": "ok",
+      "bytes": 20760
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites-sdk/code-your-site/account-level-development.md",
+      "path": "wix-docs/docs/develop-websites-sdk/code-your-site/account-level-development.md",
+      "status": "ok",
+      "bytes": 674
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites-sdk/code-your-site/authorization.md",
+      "path": "wix-docs/docs/develop-websites-sdk/code-your-site/authorization.md",
+      "status": "ok",
+      "bytes": 574
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites-sdk/code-your-site/best-practices.md",
+      "path": "wix-docs/docs/develop-websites-sdk/code-your-site/best-practices.md",
+      "status": "ok",
+      "bytes": 2090
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites-sdk/code-your-site/build-a-custom-backend.md",
+      "path": "wix-docs/docs/develop-websites-sdk/code-your-site/build-a-custom-backend.md",
+      "status": "ok",
+      "bytes": 4291
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites-sdk/code-your-site/build-a-custom-dashboard.md",
+      "path": "wix-docs/docs/develop-websites-sdk/code-your-site/build-a-custom-dashboard.md",
+      "status": "ok",
+      "bytes": 638
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites-sdk/code-your-site/build-a-custom-frontend.md",
+      "path": "wix-docs/docs/develop-websites-sdk/code-your-site/build-a-custom-frontend.md",
+      "status": "ok",
+      "bytes": 3933
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites-sdk/code-your-site/code-with-java-script.md",
+      "path": "wix-docs/docs/develop-websites-sdk/code-your-site/code-with-java-script.md",
+      "status": "ok",
+      "bytes": 888
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites-sdk/code-your-site/developer-environments.md",
+      "path": "wix-docs/docs/develop-websites-sdk/code-your-site/developer-environments.md",
+      "status": "ok",
+      "bytes": 8245
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites-sdk/code-your-site/extend-wix-business-solutions.md",
+      "path": "wix-docs/docs/develop-websites-sdk/code-your-site/extend-wix-business-solutions.md",
+      "status": "ok",
+      "bytes": 2710
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites-sdk/code-your-site/work-with-data.md",
+      "path": "wix-docs/docs/develop-websites-sdk/code-your-site/work-with-data.md",
+      "status": "ok",
+      "bytes": 4769
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites-sdk/get-started.md",
+      "path": "wix-docs/docs/develop-websites-sdk/get-started.md",
+      "status": "ok",
+      "bytes": 5808
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites-sdk/get-started/overview.md",
+      "path": "wix-docs/docs/develop-websites-sdk/get-started/overview.md",
+      "status": "ok",
+      "bytes": 1303
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites-sdk/get-started/quick-start.md",
+      "path": "wix-docs/docs/develop-websites-sdk/get-started/quick-start.md",
+      "status": "ok",
+      "bytes": 430
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites-sdk/get-started/tutorials.md",
+      "path": "wix-docs/docs/develop-websites-sdk/get-started/tutorials.md",
+      "status": "ok",
+      "bytes": 4689
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites-sdk/maintain-your-site.md",
+      "path": "wix-docs/docs/develop-websites-sdk/maintain-your-site.md",
+      "status": "ok",
+      "bytes": 1356
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites-sdk/maintain-your-site/monitor-your-site.md",
+      "path": "wix-docs/docs/develop-websites-sdk/maintain-your-site/monitor-your-site.md",
+      "status": "ok",
+      "bytes": 514
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites-sdk/maintain-your-site/scale-your-site.md",
+      "path": "wix-docs/docs/develop-websites-sdk/maintain-your-site/scale-your-site.md",
+      "status": "ok",
+      "bytes": 1238
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites-sdk/publish-your-site.md",
+      "path": "wix-docs/docs/develop-websites-sdk/publish-your-site.md",
+      "status": "ok",
+      "bytes": 581
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites-sdk/publish-your-site/publish-error-log.md",
+      "path": "wix-docs/docs/develop-websites-sdk/publish-your-site/publish-error-log.md",
+      "status": "ok",
+      "bytes": 504
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites-sdk/publish-your-site/site-history.md",
+      "path": "wix-docs/docs/develop-websites-sdk/publish-your-site/site-history.md",
+      "status": "ok",
+      "bytes": 471
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites-sdk/test-your-site.md",
+      "path": "wix-docs/docs/develop-websites-sdk/test-your-site.md",
+      "status": "ok",
+      "bytes": 2157
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites-sdk/test-your-site/debug-your-code.md",
+      "path": "wix-docs/docs/develop-websites-sdk/test-your-site/debug-your-code.md",
+      "status": "ok",
+      "bytes": 644
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites-sdk/test-your-site/test-backend-functions.md",
+      "path": "wix-docs/docs/develop-websites-sdk/test-your-site/test-backend-functions.md",
+      "status": "ok",
+      "bytes": 837
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites-sdk/test-your-site/work-with-test-sites.md",
+      "path": "wix-docs/docs/develop-websites-sdk/test-your-site/work-with-test-sites.md",
+      "status": "ok",
+      "bytes": 479
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites-sdk/test-your-site/work-with-wix-logs.md",
+      "path": "wix-docs/docs/develop-websites-sdk/test-your-site/work-with-wix-logs.md",
+      "status": "ok",
+      "bytes": 1061
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites.md",
+      "path": "wix-docs/docs/develop-websites.md",
+      "status": "ok",
+      "bytes": 6331
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites/articles.md",
+      "path": "wix-docs/docs/develop-websites/articles.md",
+      "status": "ok",
+      "bytes": 28215
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites/articles/best-practices.md",
+      "path": "wix-docs/docs/develop-websites/articles/best-practices.md",
+      "status": "ok",
+      "bytes": 1915
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites/articles/code-tutorials.md",
+      "path": "wix-docs/docs/develop-websites/articles/code-tutorials.md",
+      "status": "ok",
+      "bytes": 9393
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites/articles/coding-with-velo.md",
+      "path": "wix-docs/docs/develop-websites/articles/coding-with-velo.md",
+      "status": "ok",
+      "bytes": 12174
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites/articles/contact-us.md",
+      "path": "wix-docs/docs/develop-websites/articles/contact-us.md",
+      "status": "ok",
+      "bytes": 512
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites/articles/databases.md",
+      "path": "wix-docs/docs/develop-websites/articles/databases.md",
+      "status": "ok",
+      "bytes": 6875
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites/articles/get-started.md",
+      "path": "wix-docs/docs/develop-websites/articles/get-started.md",
+      "status": "ok",
+      "bytes": 1514
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites/articles/wix-apps.md",
+      "path": "wix-docs/docs/develop-websites/articles/wix-apps.md",
+      "status": "ok",
+      "bytes": 5770
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites/articles/wix-editor-elements.md",
+      "path": "wix-docs/docs/develop-websites/articles/wix-editor-elements.md",
+      "status": "ok",
+      "bytes": 3974
+    },
+    {
+      "url": "https://dev.wix.com/docs/develop-websites/articles/workspace-tools.md",
+      "path": "wix-docs/docs/develop-websites/articles/workspace-tools.md",
+      "status": "ok",
+      "bytes": 11986
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk.md",
+      "path": "wix-docs/docs/sdk.md",
+      "status": "ok",
+      "bytes": 20064
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/articles.md",
+      "path": "wix-docs/docs/sdk/articles.md",
+      "status": "ok",
+      "bytes": 1331
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/articles/get-started.md",
+      "path": "wix-docs/docs/sdk/articles/get-started.md",
+      "status": "ok",
+      "bytes": 578
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/articles/set-up-a-client.md",
+      "path": "wix-docs/docs/sdk/articles/set-up-a-client.md",
+      "status": "ok",
+      "bytes": 476
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp.md",
+      "path": "wix-docs/docs/sdk/articles/use-the-wix-mcp.md",
+      "status": "ok",
+      "bytes": 458
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/articles/work-with-the-sdk.md",
+      "path": "wix-docs/docs/sdk/articles/work-with-the-sdk.md",
+      "status": "ok",
+      "bytes": 460
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/business-solutions.md",
+      "path": "wix-docs/docs/sdk/business-solutions.md",
+      "status": "ok",
+      "bytes": 10739
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/business-solutions/about-business-solutions.md",
+      "path": "wix-docs/docs/sdk/business-solutions/about-business-solutions.md",
+      "status": "ok",
+      "bytes": 1768
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/business-solutions/ai-site-chat.md",
+      "path": "wix-docs/docs/sdk/business-solutions/ai-site-chat.md",
+      "status": "ok",
+      "bytes": 4801
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/business-solutions/blog.md",
+      "path": "wix-docs/docs/sdk/business-solutions/blog.md",
+      "status": "ok",
+      "bytes": 2346
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/business-solutions/bookings.md",
+      "path": "wix-docs/docs/sdk/business-solutions/bookings.md",
+      "status": "ok",
+      "bytes": 1990
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/business-solutions/cache.md",
+      "path": "wix-docs/docs/sdk/business-solutions/cache.md",
+      "status": "ok",
+      "bytes": 717
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/business-solutions/crm.md",
+      "path": "wix-docs/docs/sdk/business-solutions/crm.md",
+      "status": "ok",
+      "bytes": 698
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/business-solutions/data.md",
+      "path": "wix-docs/docs/sdk/business-solutions/data.md",
+      "status": "ok",
+      "bytes": 23198
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/business-solutions/ecom.md",
+      "path": "wix-docs/docs/sdk/business-solutions/ecom.md",
+      "status": "ok",
+      "bytes": 1887
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/business-solutions/events.md",
+      "path": "wix-docs/docs/sdk/business-solutions/events.md",
+      "status": "ok",
+      "bytes": 4813
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/business-solutions/realtime.md",
+      "path": "wix-docs/docs/sdk/business-solutions/realtime.md",
+      "status": "ok",
+      "bytes": 1399
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/business-solutions/restaurants.md",
+      "path": "wix-docs/docs/sdk/business-solutions/restaurants.md",
+      "status": "ok",
+      "bytes": 619
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/business-solutions/stores.md",
+      "path": "wix-docs/docs/sdk/business-solutions/stores.md",
+      "status": "ok",
+      "bytes": 841
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/core-modules.md",
+      "path": "wix-docs/docs/sdk/core-modules.md",
+      "status": "ok",
+      "bytes": 1596
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/core-modules/about-core-modules.md",
+      "path": "wix-docs/docs/sdk/core-modules/about-core-modules.md",
+      "status": "ok",
+      "bytes": 1474
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/core-modules/essentials.md",
+      "path": "wix-docs/docs/sdk/core-modules/essentials.md",
+      "status": "ok",
+      "bytes": 830
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/core-modules/sdk.md",
+      "path": "wix-docs/docs/sdk/core-modules/sdk.md",
+      "status": "ok",
+      "bytes": 722
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/core-modules/web-methods.md",
+      "path": "wix-docs/docs/sdk/core-modules/web-methods.md",
+      "status": "ok",
+      "bytes": 437
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/frontend-modules.md",
+      "path": "wix-docs/docs/sdk/frontend-modules.md",
+      "status": "ok",
+      "bytes": 23541
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/frontend-modules/about-frontend-modules.md",
+      "path": "wix-docs/docs/sdk/frontend-modules/about-frontend-modules.md",
+      "status": "ok",
+      "bytes": 1447
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/frontend-modules/bookings.md",
+      "path": "wix-docs/docs/sdk/frontend-modules/bookings.md",
+      "status": "ok",
+      "bytes": 1233
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/frontend-modules/crm.md",
+      "path": "wix-docs/docs/sdk/frontend-modules/crm.md",
+      "status": "ok",
+      "bytes": 1211
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/frontend-modules/ecom.md",
+      "path": "wix-docs/docs/sdk/frontend-modules/ecom.md",
+      "status": "ok",
+      "bytes": 1020
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/frontend-modules/events.md",
+      "path": "wix-docs/docs/sdk/frontend-modules/events.md",
+      "status": "ok",
+      "bytes": 2610
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/frontend-modules/location.md",
+      "path": "wix-docs/docs/sdk/frontend-modules/location.md",
+      "status": "ok",
+      "bytes": 1340
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/frontend-modules/members.md",
+      "path": "wix-docs/docs/sdk/frontend-modules/members.md",
+      "status": "ok",
+      "bytes": 3104
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/frontend-modules/mobile.md",
+      "path": "wix-docs/docs/sdk/frontend-modules/mobile.md",
+      "status": "ok",
+      "bytes": 1029
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/frontend-modules/navigate-mobile.md",
+      "path": "wix-docs/docs/sdk/frontend-modules/navigate-mobile.md",
+      "status": "ok",
+      "bytes": 469
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/frontend-modules/pay.md",
+      "path": "wix-docs/docs/sdk/frontend-modules/pay.md",
+      "status": "ok",
+      "bytes": 1719
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/frontend-modules/pricing-plans.md",
+      "path": "wix-docs/docs/sdk/frontend-modules/pricing-plans.md",
+      "status": "ok",
+      "bytes": 2329
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/frontend-modules/seo.md",
+      "path": "wix-docs/docs/sdk/frontend-modules/seo.md",
+      "status": "ok",
+      "bytes": 1078
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/frontend-modules/site-realtime.md",
+      "path": "wix-docs/docs/sdk/frontend-modules/site-realtime.md",
+      "status": "ok",
+      "bytes": 926
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/frontend-modules/site.md",
+      "path": "wix-docs/docs/sdk/frontend-modules/site.md",
+      "status": "ok",
+      "bytes": 2262
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/frontend-modules/storage.md",
+      "path": "wix-docs/docs/sdk/frontend-modules/storage.md",
+      "status": "ok",
+      "bytes": 1217
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/frontend-modules/stores.md",
+      "path": "wix-docs/docs/sdk/frontend-modules/stores.md",
+      "status": "ok",
+      "bytes": 1149
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/frontend-modules/window.md",
+      "path": "wix-docs/docs/sdk/frontend-modules/window.md",
+      "status": "ok",
+      "bytes": 4525
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/host-modules.md",
+      "path": "wix-docs/docs/sdk/host-modules.md",
+      "status": "ok",
+      "bytes": 8075
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/host-modules/about-host-modules.md",
+      "path": "wix-docs/docs/sdk/host-modules/about-host-modules.md",
+      "status": "ok",
+      "bytes": 1717
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/host-modules/dashboard.md",
+      "path": "wix-docs/docs/sdk/host-modules/dashboard.md",
+      "status": "ok",
+      "bytes": 1722
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/host-modules/editor.md",
+      "path": "wix-docs/docs/sdk/host-modules/editor.md",
+      "status": "ok",
+      "bytes": 2731
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/host-modules/site.md",
+      "path": "wix-docs/docs/sdk/host-modules/site.md",
+      "status": "ok",
+      "bytes": 6890
+    },
+    {
+      "url": "https://dev.wix.com/docs/sdk/host-modules/workspace.md",
+      "path": "wix-docs/docs/sdk/host-modules/workspace.md",
+      "status": "ok",
+      "bytes": 1249
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo.md",
+      "path": "wix-docs/docs/velo.md",
+      "status": "ok",
+      "bytes": 80445
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis.md",
+      "path": "wix-docs/docs/velo/apis.md",
+      "status": "ok",
+      "bytes": 224978
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/about-velo-apis-and-the-sdk.md",
+      "path": "wix-docs/docs/velo/apis/about-velo-apis-and-the-sdk.md",
+      "status": "ok",
+      "bytes": 1946
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-activity-counters-v2.md",
+      "path": "wix-docs/docs/velo/apis/wix-activity-counters-v2.md",
+      "status": "ok",
+      "bytes": 3552
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-analytics-v2.md",
+      "path": "wix-docs/docs/velo/apis/wix-analytics-v2.md",
+      "status": "ok",
+      "bytes": 1283
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-auth.md",
+      "path": "wix-docs/docs/velo/apis/wix-auth.md",
+      "status": "ok",
+      "bytes": 386
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-billing-backend.md",
+      "path": "wix-docs/docs/velo/apis/wix-billing-backend.md",
+      "status": "ok",
+      "bytes": 3194
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-billing-v2.md",
+      "path": "wix-docs/docs/velo/apis/wix-billing-v2.md",
+      "status": "ok",
+      "bytes": 7970
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-blog-backend.md",
+      "path": "wix-docs/docs/velo/apis/wix-blog-backend.md",
+      "status": "ok",
+      "bytes": 17823
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-bookings-backend.md",
+      "path": "wix-docs/docs/velo/apis/wix-bookings-backend.md",
+      "status": "ok",
+      "bytes": 11543
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-bookings-frontend.md",
+      "path": "wix-docs/docs/velo/apis/wix-bookings-frontend.md",
+      "status": "ok",
+      "bytes": 1295
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-bookings-v2.md",
+      "path": "wix-docs/docs/velo/apis/wix-bookings-v2.md",
+      "status": "ok",
+      "bytes": 15614
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-business-tools-v2.md",
+      "path": "wix-docs/docs/velo/apis/wix-business-tools-v2.md",
+      "status": "ok",
+      "bytes": 5150
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-cache-backend.md",
+      "path": "wix-docs/docs/velo/apis/wix-cache-backend.md",
+      "status": "ok",
+      "bytes": 530
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-captcha-backend.md",
+      "path": "wix-docs/docs/velo/apis/wix-captcha-backend.md",
+      "status": "ok",
+      "bytes": 434
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-captcha-v2.md",
+      "path": "wix-docs/docs/velo/apis/wix-captcha-v2.md",
+      "status": "ok",
+      "bytes": 502
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-chat-backend.md",
+      "path": "wix-docs/docs/velo/apis/wix-chat-backend.md",
+      "status": "ok",
+      "bytes": 813
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-comments-v2.md",
+      "path": "wix-docs/docs/velo/apis/wix-comments-v2.md",
+      "status": "ok",
+      "bytes": 3657
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-crm-backend.md",
+      "path": "wix-docs/docs/velo/apis/wix-crm-backend.md",
+      "status": "ok",
+      "bytes": 14793
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-crm-frontend.md",
+      "path": "wix-docs/docs/velo/apis/wix-crm-frontend.md",
+      "status": "ok",
+      "bytes": 1053
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-crm-v2.md",
+      "path": "wix-docs/docs/velo/apis/wix-crm-v2.md",
+      "status": "ok",
+      "bytes": 11322
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-dashboard-management-v2.md",
+      "path": "wix-docs/docs/velo/apis/wix-dashboard-management-v2.md",
+      "status": "ok",
+      "bytes": 1282
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-dashboard.md",
+      "path": "wix-docs/docs/velo/apis/wix-dashboard.md",
+      "status": "ok",
+      "bytes": 1286
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-data-v2.md",
+      "path": "wix-docs/docs/velo/apis/wix-data-v2.md",
+      "status": "ok",
+      "bytes": 2915
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-data.md",
+      "path": "wix-docs/docs/velo/apis/wix-data.md",
+      "status": "ok",
+      "bytes": 14111
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-ecom-backend.md",
+      "path": "wix-docs/docs/velo/apis/wix-ecom-backend.md",
+      "status": "ok",
+      "bytes": 22332
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-ecom-frontend.md",
+      "path": "wix-docs/docs/velo/apis/wix-ecom-frontend.md",
+      "status": "ok",
+      "bytes": 833
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-ecom-v2.md",
+      "path": "wix-docs/docs/velo/apis/wix-ecom-v2.md",
+      "status": "ok",
+      "bytes": 727
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-email-marketing-v2.md",
+      "path": "wix-docs/docs/velo/apis/wix-email-marketing-v2.md",
+      "status": "ok",
+      "bytes": 3012
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-events-backend.md",
+      "path": "wix-docs/docs/velo/apis/wix-events-backend.md",
+      "status": "ok",
+      "bytes": 7010
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-events-frontend.md",
+      "path": "wix-docs/docs/velo/apis/wix-events-frontend.md",
+      "status": "ok",
+      "bytes": 2557
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-events-v2.md",
+      "path": "wix-docs/docs/velo/apis/wix-events-v2.md",
+      "status": "ok",
+      "bytes": 27787
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-fetch.md",
+      "path": "wix-docs/docs/velo/apis/wix-fetch.md",
+      "status": "ok",
+      "bytes": 1347
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-forms-v2.md",
+      "path": "wix-docs/docs/velo/apis/wix-forms-v2.md",
+      "status": "ok",
+      "bytes": 4296
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-forum-backend.md",
+      "path": "wix-docs/docs/velo/apis/wix-forum-backend.md",
+      "status": "ok",
+      "bytes": 3183
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-forum-v2.md",
+      "path": "wix-docs/docs/velo/apis/wix-forum-v2.md",
+      "status": "ok",
+      "bytes": 2091
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-groups-backend.md",
+      "path": "wix-docs/docs/velo/apis/wix-groups-backend.md",
+      "status": "ok",
+      "bytes": 16088
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-groups-v2.md",
+      "path": "wix-docs/docs/velo/apis/wix-groups-v2.md",
+      "status": "ok",
+      "bytes": 10478
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-inbox-v2.md",
+      "path": "wix-docs/docs/velo/apis/wix-inbox-v2.md",
+      "status": "ok",
+      "bytes": 1112
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-location-frontend.md",
+      "path": "wix-docs/docs/velo/apis/wix-location-frontend.md",
+      "status": "ok",
+      "bytes": 1361
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-loyalty-v2.md",
+      "path": "wix-docs/docs/velo/apis/wix-loyalty-v2.md",
+      "status": "ok",
+      "bytes": 15037
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-marketing-backend.md",
+      "path": "wix-docs/docs/velo/apis/wix-marketing-backend.md",
+      "status": "ok",
+      "bytes": 1483
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-marketing-tags-v2.md",
+      "path": "wix-docs/docs/velo/apis/wix-marketing-tags-v2.md",
+      "status": "ok",
+      "bytes": 928
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-marketing-v2.md",
+      "path": "wix-docs/docs/velo/apis/wix-marketing-v2.md",
+      "status": "ok",
+      "bytes": 4673
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-media-backend.md",
+      "path": "wix-docs/docs/velo/apis/wix-media-backend.md",
+      "status": "ok",
+      "bytes": 2742
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-media-v2.md",
+      "path": "wix-docs/docs/velo/apis/wix-media-v2.md",
+      "status": "ok",
+      "bytes": 4239
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-members-backend.md",
+      "path": "wix-docs/docs/velo/apis/wix-members-backend.md",
+      "status": "ok",
+      "bytes": 4915
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-members-frontend.md",
+      "path": "wix-docs/docs/velo/apis/wix-members-frontend.md",
+      "status": "ok",
+      "bytes": 2968
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-members-v2.md",
+      "path": "wix-docs/docs/velo/apis/wix-members-v2.md",
+      "status": "ok",
+      "bytes": 6505
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-mobile.md",
+      "path": "wix-docs/docs/velo/apis/wix-mobile.md",
+      "status": "ok",
+      "bytes": 1051
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-multilingual-v2.md",
+      "path": "wix-docs/docs/velo/apis/wix-multilingual-v2.md",
+      "status": "ok",
+      "bytes": 727
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-navigate-mobile.md",
+      "path": "wix-docs/docs/velo/apis/wix-navigate-mobile.md",
+      "status": "ok",
+      "bytes": 709
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-pay-backend.md",
+      "path": "wix-docs/docs/velo/apis/wix-pay-backend.md",
+      "status": "ok",
+      "bytes": 2213
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-pay-frontend.md",
+      "path": "wix-docs/docs/velo/apis/wix-pay-frontend.md",
+      "status": "ok",
+      "bytes": 1546
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-payment-provider-backend.md",
+      "path": "wix-docs/docs/velo/apis/wix-payment-provider-backend.md",
+      "status": "ok",
+      "bytes": 475
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-pricing-plans-backend.md",
+      "path": "wix-docs/docs/velo/apis/wix-pricing-plans-backend.md",
+      "status": "ok",
+      "bytes": 9916
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-pricing-plans-frontend.md",
+      "path": "wix-docs/docs/velo/apis/wix-pricing-plans-frontend.md",
+      "status": "ok",
+      "bytes": 1948
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-pricing-plans-v2.md",
+      "path": "wix-docs/docs/velo/apis/wix-pricing-plans-v2.md",
+      "status": "ok",
+      "bytes": 6551
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-pro-gallery-backend.md",
+      "path": "wix-docs/docs/velo/apis/wix-pro-gallery-backend.md",
+      "status": "ok",
+      "bytes": 1966
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-realtime-frontend.md",
+      "path": "wix-docs/docs/velo/apis/wix-realtime-frontend.md",
+      "status": "ok",
+      "bytes": 811
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-restaurants-v2.md",
+      "path": "wix-docs/docs/velo/apis/wix-restaurants-v2.md",
+      "status": "ok",
+      "bytes": 36275
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-reviews-v2.md",
+      "path": "wix-docs/docs/velo/apis/wix-reviews-v2.md",
+      "status": "ok",
+      "bytes": 4479
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-search.md",
+      "path": "wix-docs/docs/velo/apis/wix-search.md",
+      "status": "ok",
+      "bytes": 5191
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-secrets-backend-v2.md",
+      "path": "wix-docs/docs/velo/apis/wix-secrets-backend-v2.md",
+      "status": "ok",
+      "bytes": 975
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-secrets-backend.md",
+      "path": "wix-docs/docs/velo/apis/wix-secrets-backend.md",
+      "status": "ok",
+      "bytes": 900
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-seo-frontend.md",
+      "path": "wix-docs/docs/velo/apis/wix-seo-frontend.md",
+      "status": "ok",
+      "bytes": 1011
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-site-backend.md",
+      "path": "wix-docs/docs/velo/apis/wix-site-backend.md",
+      "status": "ok",
+      "bytes": 2267
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-site-frontend.md",
+      "path": "wix-docs/docs/velo/apis/wix-site-frontend.md",
+      "status": "ok",
+      "bytes": 2116
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-site-plugins-v1.md",
+      "path": "wix-docs/docs/velo/apis/wix-site-plugins-v1.md",
+      "status": "ok",
+      "bytes": 645
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-storage-frontend.md",
+      "path": "wix-docs/docs/velo/apis/wix-storage-frontend.md",
+      "status": "ok",
+      "bytes": 1142
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-storage-mobile.md",
+      "path": "wix-docs/docs/velo/apis/wix-storage-mobile.md",
+      "status": "ok",
+      "bytes": 1087
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-stores-backend.md",
+      "path": "wix-docs/docs/velo/apis/wix-stores-backend.md",
+      "status": "ok",
+      "bytes": 5680
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-stores-frontend.md",
+      "path": "wix-docs/docs/velo/apis/wix-stores-frontend.md",
+      "status": "ok",
+      "bytes": 2425
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-stores-v2.md",
+      "path": "wix-docs/docs/velo/apis/wix-stores-v2.md",
+      "status": "ok",
+      "bytes": 7697
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-stores-v3.md",
+      "path": "wix-docs/docs/velo/apis/wix-stores-v3.md",
+      "status": "ok",
+      "bytes": 2539
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-table-reservations-v2.md",
+      "path": "wix-docs/docs/velo/apis/wix-table-reservations-v2.md",
+      "status": "ok",
+      "bytes": 8714
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-tags-v1.md",
+      "path": "wix-docs/docs/velo/apis/wix-tags-v1.md",
+      "status": "ok",
+      "bytes": 555
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-urls-v2.md",
+      "path": "wix-docs/docs/velo/apis/wix-urls-v2.md",
+      "status": "ok",
+      "bytes": 851
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-web-module.md",
+      "path": "wix-docs/docs/velo/apis/wix-web-module.md",
+      "status": "ok",
+      "bytes": 415
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/apis/wix-window-frontend.md",
+      "path": "wix-docs/docs/velo/apis/wix-window-frontend.md",
+      "status": "ok",
+      "bytes": 4274
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/articles.md",
+      "path": "wix-docs/docs/velo/articles.md",
+      "status": "ok",
+      "bytes": 7970
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/articles/api-overview.md",
+      "path": "wix-docs/docs/velo/articles/api-overview.md",
+      "status": "ok",
+      "bytes": 1206
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/articles/getting-started.md",
+      "path": "wix-docs/docs/velo/articles/getting-started.md",
+      "status": "ok",
+      "bytes": 3296
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/articles/tutorials.md",
+      "path": "wix-docs/docs/velo/articles/tutorials.md",
+      "status": "ok",
+      "bytes": 332
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/articles/velo-package-readmes.md",
+      "path": "wix-docs/docs/velo/articles/velo-package-readmes.md",
+      "status": "ok",
+      "bytes": 3788
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/events-service-plugins.md",
+      "path": "wix-docs/docs/velo/events-service-plugins.md",
+      "status": "ok",
+      "bytes": 31733
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/events-service-plugins/about-events-service-plugins-and-the-sdk.md",
+      "path": "wix-docs/docs/velo/events-service-plugins/about-events-service-plugins-and-the-sdk.md",
+      "status": "ok",
+      "bytes": 2138
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/events-service-plugins/activity-counters.md",
+      "path": "wix-docs/docs/velo/events-service-plugins/activity-counters.md",
+      "status": "ok",
+      "bytes": 664
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/events-service-plugins/automations.md",
+      "path": "wix-docs/docs/velo/events-service-plugins/automations.md",
+      "status": "ok",
+      "bytes": 806
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/events-service-plugins/billing.md",
+      "path": "wix-docs/docs/velo/events-service-plugins/billing.md",
+      "status": "ok",
+      "bytes": 943
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/events-service-plugins/bookings.md",
+      "path": "wix-docs/docs/velo/events-service-plugins/bookings.md",
+      "status": "ok",
+      "bytes": 2644
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/events-service-plugins/business-tools.md",
+      "path": "wix-docs/docs/velo/events-service-plugins/business-tools.md",
+      "status": "ok",
+      "bytes": 1043
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/events-service-plugins/comments.md",
+      "path": "wix-docs/docs/velo/events-service-plugins/comments.md",
+      "status": "ok",
+      "bytes": 1182
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/events-service-plugins/crm.md",
+      "path": "wix-docs/docs/velo/events-service-plugins/crm.md",
+      "status": "ok",
+      "bytes": 1649
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/events-service-plugins/data.md",
+      "path": "wix-docs/docs/velo/events-service-plugins/data.md",
+      "status": "ok",
+      "bytes": 4598
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/events-service-plugins/e-commerce.md",
+      "path": "wix-docs/docs/velo/events-service-plugins/e-commerce.md",
+      "status": "ok",
+      "bytes": 8056
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/events-service-plugins/email-marketing.md",
+      "path": "wix-docs/docs/velo/events-service-plugins/email-marketing.md",
+      "status": "ok",
+      "bytes": 667
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/events-service-plugins/forms.md",
+      "path": "wix-docs/docs/velo/events-service-plugins/forms.md",
+      "status": "ok",
+      "bytes": 1447
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/events-service-plugins/forum.md",
+      "path": "wix-docs/docs/velo/events-service-plugins/forum.md",
+      "status": "ok",
+      "bytes": 2204
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/events-service-plugins/groups.md",
+      "path": "wix-docs/docs/velo/events-service-plugins/groups.md",
+      "status": "ok",
+      "bytes": 1491
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/events-service-plugins/inbox.md",
+      "path": "wix-docs/docs/velo/events-service-plugins/inbox.md",
+      "status": "ok",
+      "bytes": 917
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/events-service-plugins/loyalty.md",
+      "path": "wix-docs/docs/velo/events-service-plugins/loyalty.md",
+      "status": "ok",
+      "bytes": 1860
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/events-service-plugins/marketing-tags.md",
+      "path": "wix-docs/docs/velo/events-service-plugins/marketing-tags.md",
+      "status": "ok",
+      "bytes": 852
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/events-service-plugins/marketing.md",
+      "path": "wix-docs/docs/velo/events-service-plugins/marketing.md",
+      "status": "ok",
+      "bytes": 845
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/events-service-plugins/media.md",
+      "path": "wix-docs/docs/velo/events-service-plugins/media.md",
+      "status": "ok",
+      "bytes": 1331
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/events-service-plugins/members.md",
+      "path": "wix-docs/docs/velo/events-service-plugins/members.md",
+      "status": "ok",
+      "bytes": 2349
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/events-service-plugins/payments.md",
+      "path": "wix-docs/docs/velo/events-service-plugins/payments.md",
+      "status": "ok",
+      "bytes": 652
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/events-service-plugins/pricing-plans.md",
+      "path": "wix-docs/docs/velo/events-service-plugins/pricing-plans.md",
+      "status": "ok",
+      "bytes": 2605
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/events-service-plugins/pro-gallery.md",
+      "path": "wix-docs/docs/velo/events-service-plugins/pro-gallery.md",
+      "status": "ok",
+      "bytes": 1239
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/events-service-plugins/routers.md",
+      "path": "wix-docs/docs/velo/events-service-plugins/routers.md",
+      "status": "ok",
+      "bytes": 2914
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/events-service-plugins/site-monitoring.md",
+      "path": "wix-docs/docs/velo/events-service-plugins/site-monitoring.md",
+      "status": "ok",
+      "bytes": 818
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/events-service-plugins/stores.md",
+      "path": "wix-docs/docs/velo/events-service-plugins/stores.md",
+      "status": "ok",
+      "bytes": 706
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/events-service-plugins/table-reservations.md",
+      "path": "wix-docs/docs/velo/events-service-plugins/table-reservations.md",
+      "status": "ok",
+      "bytes": 982
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/events-service-plugins/wix-events.md",
+      "path": "wix-docs/docs/velo/events-service-plugins/wix-events.md",
+      "status": "ok",
+      "bytes": 2100
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/velo-only-apis.md",
+      "path": "wix-docs/docs/velo/velo-only-apis.md",
+      "status": "ok",
+      "bytes": 351110
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/velo-only-apis/$w.md",
+      "path": "wix-docs/docs/velo/velo-only-apis/$w.md",
+      "status": "ok",
+      "bytes": 342252
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/velo-only-apis/$widget.md",
+      "path": "wix-docs/docs/velo/velo-only-apis/$widget.md",
+      "status": "ok",
+      "bytes": 607
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/velo-only-apis/about-velo-only-apis-and-the-sdk.md",
+      "path": "wix-docs/docs/velo/velo-only-apis/about-velo-only-apis-and-the-sdk.md",
+      "status": "ok",
+      "bytes": 1989
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/velo-only-apis/wix-animations-frontend.md",
+      "path": "wix-docs/docs/velo/velo-only-apis/wix-animations-frontend.md",
+      "status": "ok",
+      "bytes": 1681
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/velo-only-apis/wix-application.md",
+      "path": "wix-docs/docs/velo/velo-only-apis/wix-application.md",
+      "status": "ok",
+      "bytes": 704
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/velo-only-apis/wix-configs-backend.md",
+      "path": "wix-docs/docs/velo/velo-only-apis/wix-configs-backend.md",
+      "status": "ok",
+      "bytes": 500
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/velo-only-apis/wix-editor.md",
+      "path": "wix-docs/docs/velo/velo-only-apis/wix-editor.md",
+      "status": "ok",
+      "bytes": 1074
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/velo-only-apis/wix-http-functions.md",
+      "path": "wix-docs/docs/velo/velo-only-apis/wix-http-functions.md",
+      "status": "ok",
+      "bytes": 4280
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/velo-only-apis/wix-realtime-backend.md",
+      "path": "wix-docs/docs/velo/velo-only-apis/wix-realtime-backend.md",
+      "status": "ok",
+      "bytes": 1286
+    },
+    {
+      "url": "https://dev.wix.com/docs/velo/velo-only-apis/wix-widget.md",
+      "path": "wix-docs/docs/velo/velo-only-apis/wix-widget.md",
+      "status": "ok",
+      "bytes": 836
+    },
+    {
+      "url": "https://dev.wix.com/docs/wix-cli.md",
+      "path": "wix-docs/docs/wix-cli.md",
+      "status": "ok",
+      "bytes": 5314
+    },
+    {
+      "url": "https://dev.wix.com/docs/wix-cli/command-reference.md",
+      "path": "wix-docs/docs/wix-cli/command-reference.md",
+      "status": "ok",
+      "bytes": 2122
+    },
+    {
+      "url": "https://dev.wix.com/docs/wix-cli/command-reference/global-commands.md",
+      "path": "wix-docs/docs/wix-cli/command-reference/global-commands.md",
+      "status": "ok",
+      "bytes": 867
+    },
+    {
+      "url": "https://dev.wix.com/docs/wix-cli/command-reference/introduction.md",
+      "path": "wix-docs/docs/wix-cli/command-reference/introduction.md",
+      "status": "ok",
+      "bytes": 3614
+    },
+    {
+      "url": "https://dev.wix.com/docs/wix-cli/command-reference/project-commands.md",
+      "path": "wix-docs/docs/wix-cli/command-reference/project-commands.md",
+      "status": "ok",
+      "bytes": 1498
+    },
+    {
+      "url": "https://dev.wix.com/docs/wix-cli/guides.md",
+      "path": "wix-docs/docs/wix-cli/guides.md",
+      "status": "ok",
+      "bytes": 5147
+    },
+    {
+      "url": "https://dev.wix.com/docs/wix-cli/guides/about-the-wix-cli.md",
+      "path": "wix-docs/docs/wix-cli/guides/about-the-wix-cli.md",
+      "status": "ok",
+      "bytes": 10174
+    },
+    {
+      "url": "https://dev.wix.com/docs/wix-cli/guides/development.md",
+      "path": "wix-docs/docs/wix-cli/guides/development.md",
+      "status": "ok",
+      "bytes": 2590
+    },
+    {
+      "url": "https://dev.wix.com/docs/wix-cli/guides/extensions.md",
+      "path": "wix-docs/docs/wix-cli/guides/extensions.md",
+      "status": "ok",
+      "bytes": 5663
+    },
+    {
+      "url": "https://dev.wix.com/docs/wix-cli/guides/get-started.md",
+      "path": "wix-docs/docs/wix-cli/guides/get-started.md",
+      "status": "ok",
+      "bytes": 724
+    },
+    {
+      "url": "https://dev.wix.com/docs/wix-cli/legacy.md",
+      "path": "wix-docs/docs/wix-cli/legacy.md",
+      "status": "ok",
+      "bytes": 4439
+    },
+    {
+      "url": "https://dev.wix.com/docs/wix-cli/legacy/wix-cli-for-apps.md",
+      "path": "wix-docs/docs/wix-cli/legacy/wix-cli-for-apps.md",
+      "status": "ok",
+      "bytes": 5054
+    },
+    {
+      "url": "https://dev.wix.com/docs/wix-cli/legacy/wix-cli-for-headless.md",
+      "path": "wix-docs/docs/wix-cli/legacy/wix-cli-for-headless.md",
+      "status": "ok",
+      "bytes": 2599
+    }
+  ]
+}
